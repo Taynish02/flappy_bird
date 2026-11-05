@@ -1,36 +1,36 @@
-###FLAPPY BIRD
+### FLAPPY BIRD
 
-##DESCRIPTION
+## DESCRIPTION
 
 This is a flappy bird game made by me :D. The game i made is really similar to the original game, Your supposed to flap your bird into pipes which increases your score by 1 and the more points you get the higher your score gets. If you die in the game there will be 3 text shown which is Score for the current game you've just played, High Score , and a retry button to play the game again. The main goal of this game is to get a good high score
 
-##Screenshots
+## Screenshots
 
 <img width="485" height="857" alt="Flappy bird game" src="https://github.com/user-attachments/assets/d259b9fe-c23a-48d4-b463-a6273461b9ae" />
 
 
-###Getting Started
+### Getting Started
 
-##Dependencies
+## Dependencies
 
 You can download it in any OS version
 
-##Installing The Game
+## Installing The Game
 
 I published my game in itch
 
 https://taynish.itch.io/flappy-bird
 
-##Executing Program
+## Executing Program
 
 Your supposed to extract the game to play it, If you dont it wont work and you wont be able to open my game
 
-##Help If Any Problem
+## Help If Any Problem
 
 If there's any problem in the game you could message me in slack
 @taynish
 
-##License For Game
+## License For Game
 
 Copyright (c) 2026 TANISH
 
@@ -52,7 +52,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-##Thank You
+## Thank You
 
 thank you for playing game :D
 
