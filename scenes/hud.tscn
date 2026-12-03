@@ -41,8 +41,77 @@ texture = ExtResource("3_5ysmq")
 [node name="GameOverScreen" parent="." unique_id=1119568275 instance=ExtResource("4_6fi6k")]
 visible = false
 modulate = Color(1, 1, 1, 0)
-layout_mode = 1
 offset_left = 8.0
 offset_top = 56.0
 offset_right = 8.0
 offset_bottom = 56.0
+
+[node name="ShopButton" type="Button" parent="." unique_id=47324806]
+offset_left = 176.0
+offset_top = 572.0
+offset_right = 313.0
+offset_bottom = 631.0
+theme_override_fonts/font = ExtResource("2_oo0fn")
+theme_override_font_sizes/font_size = 50
+text = "SKINS"
+
+[node name="ShopPanel" type="Panel" parent="." unique_id=449887050]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DefaultButton" type="Button" parent="ShopPanel" unique_id=89423037]
+layout_mode = 0
+offset_left = 313.0
+offset_top = 572.0
+offset_right = 450.0
+offset_bottom = 631.0
+theme_override_fonts/font = ExtResource("2_oo0fn")
+theme_override_font_sizes/font_size = 50
+text = "SKINS"
+
+[node name="Skin1Button" type="Button" parent="ShopPanel" unique_id=1810061954]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 693.0
+offset_right = 145.0
+offset_bottom = 752.0
+theme_override_fonts/font = ExtResource("2_oo0fn")
+theme_override_font_sizes/font_size = 25
+text = "SKINS"
+
+[node name="Skin2Button" type="Button" parent="ShopPanel" unique_id=873295771]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 783.0
+offset_right = 145.0
+offset_bottom = 842.0
+theme_override_fonts/font = ExtResource("2_oo0fn")
+theme_override_font_sizes/font_size = 25
+text = "SKINS"
+
+[node name="Skin3Button" type="Button" parent="ShopPanel" unique_id=493628471]
+layout_mode = 0
+offset_left = 208.0
+offset_top = 752.0
+offset_right = 345.0
+offset_bottom = 811.0
+theme_override_fonts/font = ExtResource("2_oo0fn")
+theme_override_font_sizes/font_size = 25
+text = "SKINS"
+
+[node name="CloseButton" type="Button" parent="ShopPanel" unique_id=922054965]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 572.0
+offset_right = 145.0
+offset_bottom = 631.0
+theme_override_fonts/font = ExtResource("2_oo0fn")
+theme_override_font_sizes/font_size = 50
+text = "SKINS"
+
+[connection signal="pressed" from="ShopButton" to="." method="_on_shop_button_pressed"]
+[connection signal="pressed" from="ShopPanel/DefaultButton" to="." method="_on_default_button_pressed"]
+[connection signal="pressed" from="ShopPanel/Skin1Button" to="." method="_on_skin_1_button_pressed"]
+[connection signal="pressed" from="ShopPanel/Skin2Button" to="." method="_on_skin_2_button_pressed"]
+[connection signal="pressed" from="ShopPanel/Skin3Button" to="." method="_on_skin_3_button_pressed"]
+[connection signal="pressed" from="ShopPanel/CloseButton" to="." method="_on_close_button_pressed"]

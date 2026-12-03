@@ -22,6 +22,10 @@ var falling_angular_velocity = 5.0
 
 func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_pressed("flap")&& is_alive:
+		var shop_btn = get_node("../HUD/ShopButton")
+		var shop_panel = get_node("../HUD/ShopPanel")
+		if shop_panel.visible or (shop_btn.visible and shop_btn.get_global_rect().has_point(get_viewport().get_mouse_position())):
+			return
 		if !started:
 			start_game()
 		flap()
